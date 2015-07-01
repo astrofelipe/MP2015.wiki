@@ -7,10 +7,10 @@ La carpeta debe contener imágenes y catálogos (idéntico a lo que entrega Rodr
 
 ##Parámetros##
 
-*a* Ejecuta todas las tareas
-*r* Crea los archivos con RA DEC
-*c* Crea el CMD (match de la K_ref y J_ref)
-*e* Realiza el match entre cada época y la de referencia
+**a** Ejecuta todas las tareas
+**r** Crea los archivos con RA DEC
+**c** Crea el CMD (match de la K_ref y J_ref)
+**e** Realiza el match entre cada época y la de referencia
 
 Cualquier otra, no realiza ninguna y crea el master frame con los archivos que hay (es necesario poner "-x" o cualquier cosa)
 
