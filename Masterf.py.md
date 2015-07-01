@@ -1,5 +1,7 @@
 #Masterf.py#
 
+Crea el Master Frame (master.dat) para ser usado por properm.py o proper_motion.py
+
 Llamar al archivo como
 
     python master.f <path de la fotometria> -<parámetros>
