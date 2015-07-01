@@ -1,1 +1,1 @@
-<https://github.com/astrofelipe/MP2015/wiki/1a1>
+[1 a 1](https://github.com/astrofelipe/MP2015/wiki/1a1)
