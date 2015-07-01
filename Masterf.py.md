@@ -18,3 +18,7 @@ La carpeta debe contener imágenes y catálogos (idéntico a lo que entrega Rodr
 
 Cualquier otra, no realiza ninguna y crea el master frame con los archivos que hay (es necesario poner "-x" o cualquier cosa)
 
+##Algoritmo##
+
+Insertar diagrama acá :)
+
